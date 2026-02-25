@@ -46,4 +46,5 @@ sd(mtcars$mpg)
 model4 <- lm(mpg ~ wt, data = mtcars)
 summary(model4)
 
-
+# --- Correlation matrix ---
+cor(mtcars[, c("mpg", "disp", "hp", "wt", "cyl")])
