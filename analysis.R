@@ -16,7 +16,7 @@ summary(model1)
 
 # --- Plot the relationship ---
 plot(mtcars$disp, mtcars$mpg,
-     main = "MPG vs Displacement",
+     main = "MPG vs Displacement - Branch A",
      xlab = "Displacement",
      ylab = "Miles Per Gallon",
      pch = 19, col = "steelblue")
@@ -29,3 +29,4 @@ summary(model2)
 # --- Add cylinders to the model ---
 model3 <- lm(mpg ~ disp + hp + cyl, data = mtcars)
 summary(model3)
+
