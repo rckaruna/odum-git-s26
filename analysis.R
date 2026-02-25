@@ -37,3 +37,6 @@ summary(model2)
 model3 <- lm(mpg ~ disp + hp + cyl, data = mtcars)
 summary(model3)
 
+# --- Summary statistics ---
+mean(mtcars$mpg)
+sd(mtcars$mpg)
