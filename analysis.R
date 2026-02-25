@@ -37,6 +37,13 @@ summary(model2)
 model3 <- lm(mpg ~ disp + hp + cyl, data = mtcars)
 summary(model3)
 
+
 # --- Summary statistics ---
 mean(mtcars$mpg)
 sd(mtcars$mpg)
+
+# --- Second regression: mpg predicted by weight ---
+model4 <- lm(mpg ~ wt, data = mtcars)
+summary(model4)
+
+
