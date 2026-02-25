@@ -21,3 +21,7 @@ plot(mtcars$disp, mtcars$mpg,
      ylab = "Miles Per Gallon",
      pch = 19, col = "steelblue")
 abline(model1, col = "red", lwd = 2)
+
+# --- Add horsepower to the model ---
+model2 <- lm(mpg ~ disp + hp, data = mtcars)
+summary(model2)
