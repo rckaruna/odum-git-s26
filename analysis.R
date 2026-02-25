@@ -25,3 +25,7 @@ abline(model1, col = "red", lwd = 2)
 # --- Add horsepower to the model ---
 model2 <- lm(mpg ~ disp + hp, data = mtcars)
 summary(model2)
+
+# --- Add cylinders to the model ---
+model3 <- lm(mpg ~ disp + hp + cyl, data = mtcars)
+summary(model3)
