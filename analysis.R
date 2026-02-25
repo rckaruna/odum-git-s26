@@ -16,10 +16,14 @@ summary(model1)
 
 # --- Plot the relationship ---
 plot(mtcars$disp, mtcars$mpg,
+<<<<<<< HEAD
 
     
      main = "MPG vs Displacement - Branch B",
 
+=======
+     main = "MPG vs Displacement - Branch A",
+>>>>>>> 74bfd48 (Revert "resolve merge conflict in plot tittle")
      xlab = "Displacement",
      ylab = "Miles Per Gallon",
      pch = 19, col = "steelblue")
